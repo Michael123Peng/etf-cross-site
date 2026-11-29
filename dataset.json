@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T01:25:33.545Z",
+  "generatedAt": "2026-11-29T01:02:02.029Z",
   "cards": [
     {
       "code": "0050",
@@ -596,7 +596,7 @@
       "nav": 6497245902,
       "units": 842597000,
       "tranDate": "2026-11-26",
-      "postDate": "2026-11-28",
+      "postDate": "2026-11-29",
       "holdings": 31,
       "others": []
     },
@@ -848,7 +848,7 @@
       "nav": 1865971622,
       "units": 156643000,
       "tranDate": "2026-11-26",
-      "postDate": "2026-11-28",
+      "postDate": "2026-11-29",
       "holdings": 25,
       "others": []
     },
@@ -950,7 +950,7 @@
       "nav": 431251059,
       "units": 35827000,
       "tranDate": "2026-11-25",
-      "postDate": "2026-11-28",
+      "postDate": "2026-11-29",
       "holdings": 29,
       "others": []
     }
