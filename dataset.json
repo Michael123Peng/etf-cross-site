@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:02:18.512Z",
+  "generatedAt": "2026-12-20T01:02:07.678Z",
   "cards": [
     {
       "code": "0050",
@@ -608,7 +608,7 @@
       "nav": 6338759709,
       "units": 815097000,
       "tranDate": "2026-12-17",
-      "postDate": "2026-12-19",
+      "postDate": "2026-12-20",
       "holdings": 26,
       "others": []
     },
@@ -872,7 +872,7 @@
       "nav": 1728935641,
       "units": 148643000,
       "tranDate": "2026-12-17",
-      "postDate": "2026-12-19",
+      "postDate": "2026-12-20",
       "holdings": 19,
       "others": []
     },
@@ -962,7 +962,7 @@
       "nav": 447239788,
       "units": 35827000,
       "tranDate": "2026-12-16",
-      "postDate": "2026-12-19",
+      "postDate": "2026-12-20",
       "holdings": 32,
       "others": []
     },
@@ -21183,23 +21183,6 @@
       "totalShares": 900
     },
     {
-      "code": "4768",
-      "name": "OTSUKA CORP",
-      "industry": "化學工業",
-      "market": "上櫃",
-      "coverage": 1,
-      "holders": [
-        {
-          "etf": "00421A",
-          "weight": 0.1252,
-          "shares": 500
-        }
-      ],
-      "maxWeight": 0.1252,
-      "totalValue": 0,
-      "totalShares": 500
-    },
-    {
       "code": "1925",
       "name": "DAIWA HOUSE INDUSTRY CO LTD",
       "industry": "",
@@ -21215,6 +21198,23 @@
       "maxWeight": 0.1252,
       "totalValue": 0,
       "totalShares": 900
+    },
+    {
+      "code": "4768",
+      "name": "OTSUKA CORP",
+      "industry": "化學工業",
+      "market": "上櫃",
+      "coverage": 1,
+      "holders": [
+        {
+          "etf": "00421A",
+          "weight": 0.1252,
+          "shares": 500
+        }
+      ],
+      "maxWeight": 0.1252,
+      "totalValue": 0,
+      "totalShares": 500
     },
     {
       "code": "9503",
@@ -24564,23 +24564,6 @@
       "totalShares": 305
     },
     {
-      "code": "BG",
-      "name": "BAWAG GROUP AG",
-      "industry": "",
-      "market": "",
-      "coverage": 1,
-      "holders": [
-        {
-          "etf": "00422A",
-          "weight": 0.1674,
-          "shares": 106
-        }
-      ],
-      "maxWeight": 0.1674,
-      "totalValue": 0,
-      "totalShares": 106
-    },
-    {
       "code": "CLN",
       "name": "CLARIANT AG-REG",
       "industry": "",
@@ -24596,6 +24579,23 @@
       "maxWeight": 0.1674,
       "totalValue": 0,
       "totalShares": 1455
+    },
+    {
+      "code": "BG",
+      "name": "BAWAG GROUP AG",
+      "industry": "",
+      "market": "",
+      "coverage": 1,
+      "holders": [
+        {
+          "etf": "00422A",
+          "weight": 0.1674,
+          "shares": 106
+        }
+      ],
+      "maxWeight": 0.1674,
+      "totalValue": 0,
+      "totalShares": 106
     },
     {
       "code": "AKRBP",
